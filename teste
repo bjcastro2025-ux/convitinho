@@ -68,8 +68,8 @@
 
     <div id="card">
         <div id="conteudo-principal">
-            <h1>Ei, [Minha deusa]! ❤️</h1>
-            <p>Estava aqui pensando... você aceitaria sair para [um encontro] comigo amanhã?</p>
+            <h1>Ei, Minha deusa! ❤️</h1>
+            <p>Estava aqui pensando... você aceitaria sair para um encontro comigo amanhã?</p>
             
             <div class="buttons">
                 <button id="btn-sim" onclick="aceitou()">SIM!</button>
@@ -79,7 +79,7 @@
 
         <div id="sucesso" class="sucesso">
             <h1>Eba! 😍</h1>
-            <p>Sabia que você faria a escolha certa. Vou te mandar uma mensagem agora para combinarmos os detalhes!</p>
+            <p>Treno as 15 horas, estou demasiadamente ansiosa</p>
         </div>
     </div>
 
